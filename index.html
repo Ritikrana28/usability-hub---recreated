@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="shortcut icon" href="assets/android-chrome-192x192.png" type="image/x-icon">
+    <link rel="stylesheet" href="media-queries.css">
 </head>
 <body>
 
@@ -23,7 +24,7 @@
             <a href="#" class="company-logo">
                 <img src="assets/imgi_1_asset 1.png" alt="company-logo">
             </a>
-            <div class="nav-links">
+            <div class="nav-links" id="nav-links-id">
                 <ul class="flex">
                     <li><a href="#" class="hover-links">Products</a></li>
                     <li><a href="#" class="hover-links">Customer</a></li>
@@ -33,6 +34,9 @@
                     <li><a href="#" class="hover-links primary-button">Sign-up</a></li>
                 </ul>
             </div>
+            <a href="#" class="nav-toggle hover-links" id="toggle-but-id">
+                <i class="fa-solid fa-bars"></i>
+            </a>
         </div>
     </nav>
 
@@ -138,7 +142,7 @@
         </div>
     </section>
     <section class="big-features-section">
-        <div class="container flex big-features-container" style="flex-direction: row-reverse;">
+        <div class="container flex big-features-container" id="second-big-feature-section">
             <div class="feature-img">
                 <img src="assets/imgi_21_asset 21.png" alt="">
             </div>
@@ -239,5 +243,14 @@
         </div>
     </div>
     
+    <script>
+    let toggleButton = document.getElementById("toggle-but-id");
+
+    let navLinks = document.getElementById("nav-links-id");
+
+      toggleButton.addEventListener( 'click' , () =>{
+      navLinks.classList.toggle("active");
+    })
+    </script> 
 </body>
 </html>
